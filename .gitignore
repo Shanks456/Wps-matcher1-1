@@ -1,0 +1,49 @@
+# Build artifacts
+dist/
+build/
+*.spec
+*.zip
+*.exe
+
+# Logs
+logs/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local settings
+.claude/settings.local.json
+
+# Git shim scripts
+git
+git.cmd
+git.cmd.bak
+
+# Temporary build scripts
+build*.bat
+fix_*.bat
+fix_*.py
+run_build*
+setup.bat
+BUILD_README.txt
+check_env.py
+diagnostic.py
+create_test_data.py
+build_zip.py
+
+# README files (not needed in repo)
+README.txt
+
+# Test data (generated)
+test_data/*.xlsx
+
+# Environment
+.env
